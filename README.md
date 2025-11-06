@@ -8,15 +8,15 @@
 
 
 
-- 🌱 I’m currently learning **Flutter , APIs , DataBase**
+- 🌐 My Portfolio [omarkhalifa.engineer](https://www.omarkhalifa.engineer)
 
-- 👨‍💻 All of my projects are available at [https://github.com/omarek386?tab=repositories](https://github.com/omarek386?tab=repositories)
+- 👨‍💻 All of my projects are available at [repositories](https://github.com/omarek386?tab=repositories)
 
 - 💬 Ask me about **Computer Engineering , Competitive Programming**
 
-- 📫 How to reach me **omarek386@gmail.com**
+- 📫 How to reach me **eng@omarkhalifa.engineer**
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/omar-khalifa-574989235/](https://www.linkedin.com/in/omar-khalifa-574989235/)
+- 📄 Know about my experiences [linkedin](https://www.linkedin.com/in/omar-khalifa-574989235/)
 
 - ⚡ Fun fact **Top Student at my Department (Computer Engineering)**
 
