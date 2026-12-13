@@ -1,50 +1,152 @@
+<!-- Header Banner -->
 <p align="center">
-  <img src="assets/banner.svg" alt="Omar Khalifa — Mobile & Full-Stack Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=220&section=header&text=Omar%20Khalifa&fontSize=52&fontColor=F3F7FA&fontAlignY=38&desc=Mobile%20%26amp%3B%20Full-Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Omar Khalifa — Mobile & Full-Stack Developer" width="100%" />
 </p>
 
-## About
+<!-- Typing Animation -->
+<p align="center">
+  <a href="https://omarkhalifa.me">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=396685&center=true&vCenter=true&width=560&lines=Mobile+%26+Full-Stack+Developer;Flutter+Developer+since+2023;Team+Lead+%40+Sha8lny;Open+to+Freelance+%26+Remote+Work" alt="Typing SVG" />
+  </a>
+</p>
 
-I'm **Omar Khalifa**, a **Mobile & Full-Stack Developer** based in **Alexandria, Egypt**, with mobile application development as my primary track and hands-on experience building with **Flutter since 2023**.
-
-I'm a Computer Engineer who graduated from **AIET in 2026**, ranking **3rd in my cohort** with a **3.82/4.0 GPA**. I'm currently **open to freelance and remote work**.
-
----
-
-## What I Do
-
-- **Mobile Application Development (Primary Track):** Building cross-platform mobile applications with **Flutter** and **Dart** using **Clean Architecture** and state management patterns (**BLoC/Cubit**, **GetX**, **Provider**), and shipping apps to **Google Play** and the **App Store**.
-- **Full-Stack & Backend Integration:** Connecting mobile and web clients with **Firebase**, **Supabase**, and **REST APIs** (**Dio**), alongside full-stack development using **Node.js** and **React/TypeScript**.
-- **Team Leadership:** Led the **Sha8lny** team as **Overall Team Lead** (Jun 2025 – Jun 2026).
-
----
-
-## Featured Work
-
-| Project | Role / Type | Details |
-| --- | --- | --- |
-| **Sha8lny** | Overall Team Lead | Led the team from Jun 2025 – Jun 2026 |
-| **Qcut** | Mobile Application | Published on Google Play and the App Store |
-| **Maskan** | Mobile Application | Published on Google Play and the App Store |
-| **Gusi** | Mobile Application | Published on Google Play and the App Store |
+<!-- Profile Views & Social Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=omarek386&label=Profile%20Views&color=396685&style=for-the-badge" alt="Profile Views" />
+  <a href="https://omarkhalifa.me"><img src="https://img.shields.io/badge/Portfolio-omarkhalifa.me-21384A?style=for-the-badge&logo=googlechrome&logoColor=79ADAD" alt="Portfolio" /></a>
+  <a href="https://linkedin.omarkhalifa.me"><img src="https://img.shields.io/badge/LinkedIn-linkedin.omarkhalifa.me-396685?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="mailto:omar@omarkhalifa.me"><img src="https://img.shields.io/badge/Email-omar@omarkhalifa.me-79ADAD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-## Tech Stack
+## 👨‍💻 About Me
 
-| Area | Technologies |
-| --- | --- |
-| **Mobile** | Flutter, Dart |
-| **Architecture & State** | Clean Architecture, BLoC/Cubit, GetX, Provider |
-| **Backend & APIs** | Firebase, Supabase, Node.js, REST APIs, Dio |
-| **Web** | React, TypeScript |
-| **Version Control** | Git |
+- 🌍 Based in **Alexandria, Egypt**
+- 📱 **Mobile & Full-Stack Developer** with **mobile applications** as my primary track — building with **Flutter since 2023**
+- 🎓 **Computer Engineer** — graduated from **AIET (2026)**, ranked **3rd in cohort** with a **3.82 / 4.0 GPA**
+- 🚀 Led the **Sha8lny** team as **Overall Team Lead** *(Jun 2025 – Jun 2026)*
+- 📲 Published **Qcut**, **Maskan**, and **Gusi** on **Google Play** and the **App Store**
+- 💼 **Open to freelance and remote work** — reach out via [omar@omarkhalifa.me](mailto:omar@omarkhalifa.me) or explore my portfolio at [omarkhalifa.me](https://omarkhalifa.me)
 
 ---
 
-## Links & Contact
+## 🛠️ Tech Stack
 
-Open to freelance and remote work — feel free to reach out.
+### 📱 Mobile
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+</p>
 
-- **Portfolio:** [omarkhalifa.me](https://omarkhalifa.me)
-- **LinkedIn:** [linkedin.omarkhalifa.me](https://linkedin.omarkhalifa.me)
-- **Email:** [omar@omarkhalifa.me](mailto:omar@omarkhalifa.me)
+### 🧩 State & Architecture
+<p>
+  <img src="https://img.shields.io/badge/BLoC%20%2F%20Cubit-21384A?style=for-the-badge&logo=flutter&logoColor=79ADAD" alt="BLoC / Cubit" />
+  <img src="https://img.shields.io/badge/GetX-396685?style=for-the-badge&logo=dart&logoColor=white" alt="GetX" />
+  <img src="https://img.shields.io/badge/Provider-2B547E?style=for-the-badge&logo=flutter&logoColor=white" alt="Provider" />
+  <img src="https://img.shields.io/badge/Clean%20Architecture-79ADAD?style=for-the-badge&logo=diagramsdotnet&logoColor=21384A" alt="Clean Architecture" />
+</p>
+
+### ⚙️ Backend & Tools
+<p>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=21384A" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/REST%20APIs-396685?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Dio-21384A?style=for-the-badge&logo=dart&logoColor=79ADAD" alt="Dio" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+## 🚀 Featured Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 Sha8lny</h3>
+      <p><strong>Role:</strong> Overall Team Lead</p>
+      <p><strong>Timeline:</strong> Jun 2025 – Jun 2026</p>
+      <p>
+        <img src="https://img.shields.io/badge/Leadership-Overall%20Team%20Lead-21384A?style=flat-square" alt="Overall Team Lead" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Qcut</h3>
+      <p><strong>Type:</strong> Published Mobile Application</p>
+      <p><strong>Platforms:</strong> Google Play &amp; App Store</p>
+      <p>
+        <img src="https://img.shields.io/badge/Google%20Play-Published-396685?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" />
+        <img src="https://img.shields.io/badge/App%20Store-Published-21384A?style=flat-square&logo=appstore&logoColor=white" alt="App Store" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Maskan</h3>
+      <p><strong>Type:</strong> Published Mobile Application</p>
+      <p><strong>Platforms:</strong> Google Play &amp; App Store</p>
+      <p>
+        <img src="https://img.shields.io/badge/Google%20Play-Published-396685?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" />
+        <img src="https://img.shields.io/badge/App%20Store-Published-21384A?style=flat-square&logo=appstore&logoColor=white" alt="App Store" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Gusi</h3>
+      <p><strong>Type:</strong> Published Mobile Application</p>
+      <p><strong>Platforms:</strong> Google Play &amp; App Store</p>
+      <p>
+        <img src="https://img.shields.io/badge/Google%20Play-Published-396685?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" />
+        <img src="https://img.shields.io/badge/App%20Store-Published-21384A?style=flat-square&logo=appstore&logoColor=white" alt="App Store" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <a href="https://github.com/omarek386"><img src="https://github-readme-stats.vercel.app/api?username=omarek386&show_icons=true&bg_color=F3F7FA&title_color=21384A&text_color=21384A&icon_color=396685&border_color=79ADAD&border_radius=10" alt="Omar Khalifa's GitHub Stats" height="175" /></a>
+  <a href="https://github.com/omarek386"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarek386&layout=compact&bg_color=F3F7FA&title_color=21384A&text_color=21384A&border_color=79ADAD&border_radius=10" alt="Omar Khalifa's Top Languages" height="175" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/omarek386">
+    <img src="https://streak-stats.demolab.com?user=omarek386&background=F3F7FA&border=79ADAD&stroke=79ADAD&ring=396685&fire=21384A&currStreakNum=21384A&sideNums=21384A&currStreakLabel=396685&sideLabels=396685&dates=21384A&border_radius=10" alt="Omar Khalifa's GitHub Streak" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/omarek386">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=omarek386&bg_color=F3F7FA&color=21384A&line=396685&point=21384A&area=true&area_color=79ADAD&title_color=21384A&custom_title=Omar%20Khalifa%27s%20Contribution%20Graph" alt="Omar Khalifa's GitHub Activity Graph" width="100%" />
+  </a>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <a href="https://github.com/omarek386">
+    <img src="https://trophy.ryglcloud.net/?username=omarek386&theme=flat&no-bg=true&margin-w=10&margin-h=10&column=7&rank=-%3F" alt="Omar Khalifa's GitHub Trophies" />
+  </a>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://omarkhalifa.me"><img src="https://img.shields.io/badge/Portfolio-omarkhalifa.me-21384A?style=for-the-badge&logo=googlechrome&logoColor=79ADAD" alt="Portfolio" /></a>
+  <a href="https://linkedin.omarkhalifa.me"><img src="https://img.shields.io/badge/LinkedIn-linkedin.omarkhalifa.me-396685?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="mailto:omar@omarkhalifa.me"><img src="https://img.shields.io/badge/Email-omar@omarkhalifa.me-79ADAD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<!-- Footer Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=120&section=footer" alt="Footer Banner" width="100%" />
+</p>
