@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="900" height="184" role="img" aria-label="Omar Khalifa — Mobile and Full-Stack Developer based in Alexandria, Egypt">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="182" rx="14" ry="14" />
+    </clipPath>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#396685" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#79ADAD" stop-opacity="0.22" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="898" height="182" rx="14" ry="14" fill="#F3F7FA" stroke="#79ADAD" stroke-opacity="0.35" stroke-width="1.25" />
+
+  <!-- Subtle geometric brand accents (right side, clipped to card) -->
+  <g clip-path="url(#card-clip)">
+    <circle cx="840" cy="36" r="140" fill="url(#accent-grad)" />
+    <circle cx="840" cy="36" r="96" fill="none" stroke="#396685" stroke-opacity="0.16" stroke-width="1.25" />
+    <circle cx="840" cy="36" r="56" fill="none" stroke="#79ADAD" stroke-opacity="0.35" stroke-width="1.25" />
+    <circle cx="776" cy="172" r="76" fill="#79ADAD" fill-opacity="0.12" />
+    <rect x="0" y="0" width="6" height="184" fill="#21384A" />
+  </g>
+
+  <!-- Brand color accent segments -->
+  <rect x="48" y="36" width="38" height="4" rx="2" fill="#21384A" />
+  <rect x="92" y="36" width="24" height="4" rx="2" fill="#396685" />
+  <rect x="122" y="36" width="14" height="4" rx="2" fill="#79ADAD" />
+
+  <!-- Text content -->
+  <text x="48" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5" fill="#21384A">Omar Khalifa</text>
+  <text x="48" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#396685">Mobile &amp; Full-Stack Developer</text>
+  <text x="48" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#21384A" fill-opacity="0.76">Alexandria, Egypt  ·  Flutter since 2023  ·  Open to freelance &amp; remote work</text>
+</svg>
