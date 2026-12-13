@@ -1,20 +1,12 @@
 <!-- Header Banner -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A%2C50:21384A%2C85:396685%2C100:79ADAD&height=220&section=header&text=Omar%20Khalifa&fontSize=52&fontColor=F3F7FA&fontAlignY=38&desc=Mobile%20%26amp%3B%20Full-Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:21384A%2C55:396685%2C100:79ADAD&height=220&section=header&text=Omar%20Khalifa&fontSize=52&fontColor=F3F7FA&fontAlignY=38&desc=Mobile%20%26amp%3B%20Full-Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A%2C50:21384A%2C85:396685%2C100:79ADAD&height=220&section=header&text=Omar%20Khalifa&fontSize=52&fontColor=F3F7FA&fontAlignY=38&desc=Mobile%20%26amp%3B%20Full-Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Omar Khalifa — Mobile & Full-Stack Developer" width="100%" />
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:21384A,85:396685,100:79ADAD&height=220&section=header&text=Omar%20Khalifa&fontSize=52&fontColor=F3F7FA&fontAlignY=38&desc=Mobile%20%26amp%3B%20Full-Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Omar Khalifa — Mobile & Full-Stack Developer" width="100%" />
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://omarkhalifa.me">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=79ADAD&center=true&vCenter=true&width=560&lines=Mobile+%26+Full-Stack+Developer;Flutter+Developer+since+2023;Team+Lead+%40+Sha8lny;Open+to+Freelance+%26+Remote+Work" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=396685&center=true&vCenter=true&width=560&lines=Mobile+%26+Full-Stack+Developer;Flutter+Developer+since+2023;Team+Lead+%40+Sha8lny;Open+to+Freelance+%26+Remote+Work" />
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=79ADAD&center=true&vCenter=true&width=560&lines=Mobile+%26+Full-Stack+Developer;Flutter+Developer+since+2023;Team+Lead+%40+Sha8lny;Open+to+Freelance+%26+Remote+Work" alt="Typing SVG" />
-    </picture>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=79ADAD&center=true&vCenter=true&width=560&lines=Mobile+%26+Full-Stack+Developer;Flutter+Developer+since+2023;Team+Lead+%40+Sha8lny;Open+to+Freelance+%26+Remote+Work" alt="Typing SVG" />
   </a>
 </p>
 
@@ -116,28 +108,16 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://github.com/omarek386"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=omarek386&show_icons=true&bg_color=0D1117&title_color=79ADAD&text_color=E6EDF3&icon_color=79ADAD&ring_color=79ADAD&border_color=396685&border_radius=10" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=omarek386&show_icons=true&bg_color=F3F7FA&title_color=21384A&text_color=21384A&icon_color=396685&ring_color=396685&border_color=79ADAD&border_radius=10" /><img src="https://github-readme-stats.vercel.app/api?username=omarek386&show_icons=true&bg_color=0D1117&title_color=79ADAD&text_color=E6EDF3&icon_color=79ADAD&ring_color=79ADAD&border_color=396685&border_radius=10" alt="Omar Khalifa's GitHub Stats" height="175" /></picture></a>
-  <a href="https://github.com/omarek386"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=omarek386&layout=compact&bg_color=0D1117&title_color=79ADAD&text_color=E6EDF3&border_color=396685&border_radius=10" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=omarek386&layout=compact&bg_color=F3F7FA&title_color=21384A&text_color=21384A&border_color=79ADAD&border_radius=10" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarek386&layout=compact&bg_color=0D1117&title_color=79ADAD&text_color=E6EDF3&border_color=396685&border_radius=10" alt="Omar Khalifa's Top Languages" height="175" /></picture></a>
+  <a href="https://github.com/omarek386"><img src="https://github-readme-stats.vercel.app/api?username=omarek386&show_icons=true&bg_color=0D1117&title_color=79ADAD&text_color=E6EDF3&icon_color=79ADAD&ring_color=79ADAD&border_color=396685&border_radius=10" alt="Omar Khalifa's GitHub Stats" height="175" /></a>
+  <a href="https://github.com/omarek386"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarek386&layout=compact&bg_color=0D1117&title_color=79ADAD&text_color=E6EDF3&border_color=396685&border_radius=10" alt="Omar Khalifa's Top Languages" height="175" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/omarek386">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=omarek386&background=0D1117&border=396685&stroke=21384A&ring=79ADAD&fire=79ADAD&currStreakNum=F3F7FA&sideNums=E6EDF3&currStreakLabel=79ADAD&sideLabels=9FC5E8&dates=8B949E&border_radius=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=omarek386&background=F3F7FA&border=79ADAD&stroke=79ADAD&ring=396685&fire=21384A&currStreakNum=21384A&sideNums=21384A&currStreakLabel=396685&sideLabels=396685&dates=21384A&border_radius=10" />
-      <img src="https://streak-stats.demolab.com?user=omarek386&background=0D1117&border=396685&stroke=21384A&ring=79ADAD&fire=79ADAD&currStreakNum=F3F7FA&sideNums=E6EDF3&currStreakLabel=79ADAD&sideLabels=9FC5E8&dates=8B949E&border_radius=10" alt="Omar Khalifa's GitHub Streak" />
-    </picture>
-  </a>
+  <a href="https://github.com/omarek386"><img src="https://streak-stats.demolab.com?user=omarek386&background=0D1117&border=396685&stroke=21384A&ring=79ADAD&fire=79ADAD&currStreakNum=F3F7FA&sideNums=E6EDF3&currStreakLabel=79ADAD&sideLabels=9FC5E8&dates=8B949E&border_radius=10" alt="Omar Khalifa's GitHub Streak" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/omarek386">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=omarek386&bg_color=0D1117&color=9FC5E8&line=396685&point=79ADAD&area=true&area_color=79ADAD&title_color=79ADAD&custom_title=Omar%20Khalifa%27s%20Contribution%20Graph" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=omarek386&bg_color=F3F7FA&color=21384A&line=396685&point=21384A&area=true&area_color=79ADAD&title_color=21384A&custom_title=Omar%20Khalifa%27s%20Contribution%20Graph" />
-      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=omarek386&bg_color=0D1117&color=9FC5E8&line=396685&point=79ADAD&area=true&area_color=79ADAD&title_color=79ADAD&custom_title=Omar%20Khalifa%27s%20Contribution%20Graph" alt="Omar Khalifa's GitHub Activity Graph" width="100%" />
-    </picture>
-  </a>
+  <a href="https://github.com/omarek386"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=omarek386&bg_color=0D1117&color=9FC5E8&line=396685&point=79ADAD&area=true&area_color=79ADAD&title_color=79ADAD&custom_title=Omar%20Khalifa%27s%20Contribution%20Graph" alt="Omar Khalifa's GitHub Activity Graph" width="100%" /></a>
 </p>
 
 ---
@@ -145,13 +125,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <a href="https://github.com/omarek386">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://trophy.ryglcloud.net/?username=omarek386&theme=nord&no-bg=true&margin-w=10&margin-h=10&column=7&rank=-%3F" />
-      <source media="(prefers-color-scheme: light)" srcset="https://trophy.ryglcloud.net/?username=omarek386&theme=flat&no-bg=true&margin-w=10&margin-h=10&column=7&rank=-%3F" />
-      <img src="https://trophy.ryglcloud.net/?username=omarek386&theme=nord&no-bg=true&margin-w=10&margin-h=10&column=7&rank=-%3F" alt="Omar Khalifa's GitHub Trophies" />
-    </picture>
-  </a>
+  <a href="https://github.com/omarek386"><img src="https://trophy.ryglcloud.net/?username=omarek386&theme=nord&no-bg=true&margin-w=10&margin-h=10&column=7&rank=-%3F" alt="Omar Khalifa's GitHub Trophies" /></a>
 </p>
 
 ---
@@ -166,9 +140,5 @@
 
 <!-- Footer Banner -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD%2C15:396685%2C50:21384A%2C100:0D1B2A&height=120&section=footer" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD%2C45:396685%2C100:21384A&height=120&section=footer" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD%2C15:396685%2C50:21384A%2C100:0D1B2A&height=120&section=footer" alt="Footer Banner" width="100%" />
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,15:396685,50:21384A,100:0D1B2A&height=120&section=footer" alt="Footer Banner" width="100%" />
 </p>
